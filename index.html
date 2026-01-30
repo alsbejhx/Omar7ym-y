@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة انطلاقة | النسخة المطورة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0a1128;
+            --accent: #d4af37;
+            --soft-white: #ffffff;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--soft-white);
+            color: var(--primary);
+            scroll-behavior: smooth;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #0a1128 0%, #1c2541 100%);
+        }
+        .gold-text {
+            color: var(--accent);
+        }
+        .bg-gold {
+            background-color: var(--accent);
+        }
+        /* إزالة الخطوط والحدود */
+        .no-border {
+            border: none !important;
+            box-shadow: none !important;
+        }
+        .service-card {
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+        .service-card:hover {
+            background: #ffffff;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05) !important;
+        }
+        .contact-btn {
+            transition: all 0.3s ease;
+        }
+        .contact-btn:hover {
+            filter: brightness(1.1);
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm">
+        <div class="container mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-[#0a1128] rounded-lg flex items-center justify-center">
+                    <span class="text-[#d4af37] text-xl font-black">إ</span>
+                </div>
+                <div>
+                    <h1 class="text-lg font-black text-[#0a1128] leading-none">مؤسسة انطلاقة</h1>
+                    <p class="text-[9px] text-[#d4af37] font-bold">للخدمات الطلابية</p>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex gap-8 font-bold text-sm">
+                <a href="#home" class="hover:text-[#d4af37] transition">الرئيسية</a>
+                <a href="#about" class="hover:text-[#d4af37] transition">من نحن</a>
+                <a href="#services" class="hover:text-[#d4af37] transition">خدماتنا</a>
+                <a href="#contact" class="hover:text-[#d4af37] transition">تواصل معنا</a>
+            </div>
+
+            <a href="https://wa.me/967775406066" target="_blank" class="bg-[#d4af37] text-[#0a1128] px-6 py-2 rounded-full font-black text-xs">
+                استشارة فورية
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-h-[90vh] flex items-center pt-20 px-6 overflow-hidden">
+        <div class="container mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="text-white text-right space-y-6">
+                <div class="inline-block bg-[#d4af37]/10 text-[#d4af37] px-4 py-1 rounded-md text-sm font-bold">
+                    خيارك الأول والآمن للدراسة بالخارج
+                </div>
+                <h2 class="text-5xl lg:text-7xl font-black leading-tight">
+                    انطلاقة نحو <br> <span class="gold-text">مستقبل أكاديمي</span> واعد
+                </h2>
+                <p class="text-gray-300 text-lg leading-relaxed max-w-xl">
+                    نحن شركاء نجاح كل طالب يسعى لصناعة مستقبله. نرافقك بخطوات واثقة من اختيار الجامعة حتى القبول النهائي.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="https://wa.me/967775406066" target="_blank" class="bg-[#d4af37] text-[#0a1128] px-10 py-4 rounded-xl font-black text-lg contact-btn">
+                        تواصل معنا الآن
+                    </a>
+                    <a href="#services" class="bg-white/10 text-white px-10 py-4 rounded-xl font-black text-lg hover:bg-white/20 transition">
+                        خدماتنا التعليمية
+                    </a>
+                </div>
+            </div>
+            <div class="relative hidden lg:block">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop" class="rounded-[2rem] shadow-2xl" alt="طلاب انطلاقة">
+                <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl">
+                    <p class="text-3xl font-black text-[#0a1128] leading-none">+1500</p>
+                    <p class="text-xs text-gray-500 font-bold">طالب تم قبولهم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Mission & Vision) -->
+    <section id="about" class="py-24 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-gray-50 p-10 rounded-3xl space-y-4">
+                    <div class="w-12 h-12 bg-[#d4af37]/20 text-[#d4af37] rounded-full flex items-center justify-center text-xl">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-2xl font-black">رؤيتنا</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        أن نكون شركاء نجاح لكل طالب يسعى لصناعة مستقبله بثقة وتميز، وأن نصنع مجتمعاً معرفياً عالمياً يسهم في بناء الإنسان وتنمية الأوطان.
+                    </p>
+                </div>
+                <div class="bg-[#0a1128] p-10 rounded-3xl space-y-4 text-white">
+                    <div class="w-12 h-12 bg-[#d4af37] text-[#0a1128] rounded-full flex items-center justify-center text-xl">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3 class="text-2xl font-black text-[#d4af37]">رسالتنا</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        تمكين الشباب من الوصول إلى فرص التعلم والتطور في كل مكان، وغرس أثر معرفي يستمر بالعطاء من خلال خدمات أكاديمية احترافية وشفافة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-24 px-6 bg-gray-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-[#d4af37] font-black text-sm uppercase tracking-widest mb-2">ماذا نقدم؟</h3>
+                <h2 class="text-4xl font-black text-[#0a1128]">خدمات أكاديمية شاملة</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Item -->
+                <div class="service-card p-8 rounded-2xl text-right">
+                    <i class="fas fa-graduation-cap text-3xl text-[#d4af37] mb-6"></i>
+                    <h4 class="text-xl font-black mb-4">قبولات جامعية</h4>
+                    <p class="text-gray-500 text-sm">تأمين القبولات في أفضل الجامعات العالمية (روسيا، تركيا، كندا، ماليزيا وغيرها).</p>
+                </div>
+                <div class="service-card p-8 rounded-2xl text-right">
+                    <i class="fas fa-file-alt text-3xl text-[#d4af37] mb-6"></i>
+                    <h4 class="text-xl font-black mb-4">ملف المنحة</h4>
+                    <p class="text-gray-500 text-sm">تجهيز ملفات المنح الممولة والجزئية باحترافية تضمن زيادة فرص القبول.</p>
+                </div>
+                <div class="service-card p-8 rounded-2xl text-right">
+                    <i class="fas fa-pen-nib text-3xl text-[#d4af37] mb-6"></i>
+                    <h4 class="text-xl font-black mb-4">خطاب الدافع SOP</h4>
+                    <p class="text-gray-500 text-sm">صياغة احترافية لخطابات الدافع والسير الذاتية بما يتناسب مع المعايير الدولية.</p>
+                </div>
+                <div class="service-card p-8 rounded-2xl text-right">
+                    <i class="fas fa-passport text-3xl text-[#d4af37] mb-6"></i>
+                    <h4 class="text-xl font-black mb-4">ملفات السفارة</h4>
+                    <p class="text-gray-500 text-sm">تجهيز متطلبات التأشيرة الدراسية وكشوفات الحساب البنكي للطلاب.</p>
+                </div>
+                <div class="service-card p-8 rounded-2xl text-right">
+                    <i class="fas fa-microscope text-3xl text-[#d4af37] mb-6"></i>
+                    <h4 class="text-xl font-black mb-4">البحث العلمي</h4>
+                    <p class="text-gray-500 text-sm">تجهيز خطط البحث لمرحلتي الماجستير والدكتوراه والمتابعة الأكاديمية.</p>
+                </div>
+                <div class="service-card p-8 rounded-2xl text-right">
+                    <i class="fas fa-briefcase text-3xl text-[#d4af37] mb-6"></i>
+                    <h4 class="text-xl font-black mb-4">فرص التطوع والعمل</h4>
+                    <p class="text-gray-500 text-sm">مساعدة الطلاب في التقديم لفرص التدريب والعمل الدولي المختلفة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <div class="bg-[#0a1128] rounded-[3rem] p-10 md:p-16 text-center text-white relative overflow-hidden">
+                <h3 class="text-3xl font-black mb-4 text-[#d4af37]">تواصل مع خبرائنا</h3>
+                <p class="text-gray-300 mb-12 italic">"نكتب معك قصة نجاحك القادمة ✨"</p>
+                
+                <div class="grid md:grid-cols-2 gap-4">
+                    <a href="https://wa.me/967775406066" target="_blank" class="flex items-center justify-center gap-3 bg-green-600 p-5 rounded-2xl font-bold hover:bg-green-700 transition">
+                        <i class="fab fa-whatsapp text-2xl"></i> واتساب مباشر
+                    </a>
+                    <a href="https://t.me/allcountriess" target="_blank" class="flex items-center justify-center gap-3 bg-blue-500 p-5 rounded-2xl font-bold hover:bg-blue-600 transition">
+                        <i class="fab fa-telegram-plane text-2xl"></i> قناة التليجرام
+                    </a>
+                    <a href="https://whatsapp.com/channel/0029Va8NsxzKQuJEXRGXX43b" target="_blank" class="flex items-center justify-center gap-3 bg-[#d4af37] text-[#0a1128] p-5 rounded-2xl font-bold md:col-span-2">
+                        <i class="fas fa-bell"></i> انضم لقناة المنح الرسمية
+                    </a>
+                </div>
+
+                <div class="mt-12 flex flex-col md:flex-row justify-center gap-8 text-sm text-gray-400">
+                    <div class="flex items-center justify-center gap-2">
+                        <i class="fas fa-map-marker-alt text-[#d4af37]"></i> صنعاء - شارع الدائري
+                    </div>
+                    <div class="flex items-center justify-center gap-2">
+                        <i class="fas fa-calendar-alt text-[#d4af37]"></i> منذ ٢٠٢٣/١٠/١٩
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-gray-50 text-center">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center gap-8 mb-6 text-gray-400">
+                <a href="https://www.facebook.com/profile.php?id=100083227933927" target="_blank" class="hover:text-[#d4af37] transition"><i class="fab fa-facebook text-xl"></i></a>
+                <a href="https://instagram.com/entilaqago" target="_blank" class="hover:text-[#d4af37] transition"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="https://wa.me/c/967775406066" target="_blank" class="hover:text-[#d4af37] transition"><i class="fas fa-store text-xl"></i></a>
+            </div>
+            <p class="text-xs text-gray-400 font-bold">جميع الحقوق محفوظة © ٢٠٢٦ مؤسسة انطلاقة للخدمات الطلابية</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+                      
